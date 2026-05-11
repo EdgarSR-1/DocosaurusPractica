@@ -24,3 +24,25 @@ Esta vista separa el sistema en bloques ejecutables y desplegables.
 ## Qué resalta esta capa
 
 La decisión clave aquí es que varios canales reutilizan la misma lógica, lo que evita duplicar reglas de negocio y mantiene el comportamiento alineado.
+
+## Diagrama
+
+```mermaid
+graph TB
+    User["Usuario"]
+    Telegram["Telegram"]
+    Web["Web UI"]
+    API["API REST"]
+    Orchestrator["Orquestador"]
+    Domain["Servicio de Dominio"]
+    
+    User -->|Mensaje| Telegram
+    User -->|Interfaz| Web
+    Telegram -->|Petición| API
+    Web -->|Petición| API
+    API --> Orchestrator
+    Orchestrator --> Domain
+    Domain -->|Respuesta| API
+    API -->|Resultado| Telegram
+    API -->|Resultado| Web
+```
