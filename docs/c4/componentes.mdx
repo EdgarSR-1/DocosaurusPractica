@@ -1,0 +1,25 @@
+---
+sidebar_position: 4
+---
+
+# Nivel 3 - Componentes
+
+En este nivel se descompone el backend y la UI en piezas más concretas.
+
+## Backend
+
+- `AgentOrchestrator`: interpreta la intención del usuario.
+- `TelegramAgentBot`: adapta el canal Telegram al dominio interno.
+- `TaskController`: expone la API de tareas.
+- `AssistantController`: expone la API del chat.
+- `InMemoryProjectWorkspaceService`: implementa la lógica de ejemplo.
+
+## Frontend
+
+- Panel de tareas: crea y lista elementos.
+- Panel de chat: consulta el sistema desde el navegador.
+- Estilos globales: dan consistencia visual a toda la aplicación.
+
+## Relación entre componentes
+
+Los componentes de entrada no contienen lógica de negocio; sólo traducen peticiones del canal al lenguaje del dominio. Así se mantiene una separación clara entre interfaz y comportamiento.

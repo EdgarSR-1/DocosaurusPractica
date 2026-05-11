@@ -1,0 +1,69 @@
+---
+sidebar_position: 1
+slug: /
+---
+
+import Mermaid from '@theme/Mermaid';
+
+# README C4
+
+Esta documentación resume la arquitectura del sistema con una navegación simple en la barra lateral.
+
+## Mapa del proyecto
+
+<Mermaid
+	chart={`flowchart TD
+	root[my-website]
+
+	root --> config[docusaurus.config.ts]
+	root --> sidebar[sidebars.ts]
+	root --> readme[README.md]
+	root --> docs[docs/]
+	root --> src[src/]
+	root --> blog[blog/]
+	root --> static[static/]
+
+	docs --> docsReadme[readme.mdx]
+	docs --> page1[page-1.mdx]
+	docs --> page2[page-2.mdx]
+	docs --> page3[page-3.mdx]
+	docs --> page4[page-4.mdx]
+	docs --> page5[page-5.mdx]
+	docs --> page6[page-6.mdx]
+	docs --> c4[c4/]
+
+	c4 --> c4Intro[intro.mdx]
+	c4 --> c4Contexto[contexto.mdx]
+	c4 --> c4Contenedores[contenedores.mdx]
+	c4 --> c4Componentes[componentes.mdx]
+	c4 --> c4Codigo[codigo.mdx]
+
+	src --> pages[pages/]
+	src --> components[components/]
+	src --> css[css/custom.css]
+
+	pages --> indexPage[index.tsx]
+	pages --> markdownPage[markdown-page.mdx]
+	components --> homepageFeatures[HomepageFeatures/]
+
+	blog --> blogPosts[posts and authors]
+	static --> img[img/]
+	`}
+/>
+
+## Qué encontrarás
+
+- `page-1`: contexto del sistema.
+- `page-2`: contenedores principales.
+- `page-3`: componentes internos.
+- `page-4`: mapa del código.
+- `page-5`: flujo de datos y despliegue.
+- `page-6`: notas de evolución y cierre.
+
+## Cómo usarla
+
+Empieza por esta página para tener la visión general y luego avanza en orden. La idea es leer de lo más alto a lo más concreto, como propone C4.
+
+## Sistema documentado
+
+El ejemplo base es el asistente multicanal de Telegram y web, con un orquestador compartido para evitar duplicar lógica entre canales.

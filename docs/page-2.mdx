@@ -1,0 +1,22 @@
+---
+sidebar_position: 3
+---
+
+# Page 2 - Contenedores
+
+Esta página divide el sistema en contenedores o bloques ejecutables.
+
+## Bloques principales
+
+- Bot de Telegram.
+- UI web.
+- API REST.
+- Servicio de dominio.
+
+## Relación entre bloques
+
+El canal de entrada traduce la interacción del usuario y se apoya en la API; la API delega en el servicio de dominio; el dominio devuelve la respuesta al canal original.
+
+## Idea clave
+
+La lógica de negocio vive en un punto compartido para no duplicar reglas entre interfaces.

@@ -1,0 +1,26 @@
+---
+sidebar_position: 3
+---
+
+# Nivel 2 - Contenedores
+
+Esta vista separa el sistema en bloques ejecutables y desplegables.
+
+## Contenedores principales
+
+- Bot de Telegram: recibe mensajes y los envía al orquestador.
+- Interfaz web: permite crear y consultar tareas desde el navegador.
+- API REST: expone operaciones para tareas y asistencia.
+- Servicio de dominio: mantiene la lógica compartida del proyecto.
+
+## Flujo entre contenedores
+
+1. El usuario entra por Telegram o por la web.
+2. El canal envía la petición al backend.
+3. El orquestador decide la acción.
+4. El servicio de dominio ejecuta la operación.
+5. La respuesta vuelve al canal de origen.
+
+## Qué resalta esta capa
+
+La decisión clave aquí es que varios canales reutilizan la misma lógica, lo que evita duplicar reglas de negocio y mantiene el comportamiento alineado.

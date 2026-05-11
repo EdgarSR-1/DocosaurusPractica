@@ -1,0 +1,26 @@
+---
+sidebar_position: 5
+---
+
+# Nivel 4 - Código
+
+Este nivel baja al detalle de implementación para ubicar rápidamente los archivos más importantes.
+
+## Archivos relevantes
+
+- `bot/TelegramAgentBot.java`: integración con Telegram.
+- `agent/AgentOrchestrator.java`: núcleo de decisión.
+- `service/InMemoryProjectWorkspaceService.java`: datos y operaciones del ejemplo.
+- `controller/TaskController.java`: endpoints de tareas.
+- `controller/AssistantController.java`: endpoints del asistente.
+- `src/main/resources/static/index.html`: interfaz web.
+- `src/main/resources/static/app.js`: comportamiento del frontend.
+- `src/main/resources/static/styles.css`: estilos visuales.
+
+## Qué revisar primero
+
+Si necesitas entender el sistema de arriba abajo, empieza por el orquestador y luego sigue la ruta de una petición desde el canal de entrada hasta el servicio compartido.
+
+## Uso didáctico
+
+Este nivel funciona bien para explicar una sesión de clase o una revisión técnica, porque conecta la arquitectura con nombres concretos de clases y archivos.

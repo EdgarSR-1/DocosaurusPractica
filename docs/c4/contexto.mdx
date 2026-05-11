@@ -1,0 +1,27 @@
+---
+sidebar_position: 2
+---
+
+# Nivel 1 - Contexto
+
+El sistema representa un asistente multicanal para gestionar tareas y consultas desde Telegram y desde una interfaz web.
+
+## Actores
+
+- Estudiante o usuario final, que interactúa con el sistema desde web o Telegram.
+- Profesor o evaluador, que revisa la evolución de la arquitectura.
+- El propio sistema de mensajería, que actúa como canal externo.
+
+## Sistema principal
+
+El núcleo del sistema es el orquestador del asistente. Ese componente recibe solicitudes desde distintos canales, interpreta la intención y decide qué servicio interno debe ejecutar.
+
+## Dependencias externas
+
+- Telegram como canal de entrada y salida.
+- El navegador como cliente de la UI web.
+- Un proveedor de IA opcional para el procesamiento del lenguaje natural.
+
+## Objetivo del nivel
+
+Esta vista responde a una pregunta simple: quién usa el sistema, qué problema resuelve y con qué sistemas externos se relaciona.
